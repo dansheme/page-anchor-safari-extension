@@ -19,15 +19,36 @@
         "type": "module"
     },
 
-    "content_scripts": [{
-        "js": [ "content.js" ],
-        "matches": [ "*://example.com/*" ]
-    }],
-
     "action": {
         "default_popup": "popup.html",
         "default_icon": "images/toolbar-icon.svg"
     },
 
-    "permissions": [ ]
+    "commands": {
+        "mark": {
+            "suggested_key": {
+                "default": "Ctrl+Shift+M",
+                "mac": "Command+Shift+M"
+            },
+            "description": "Mark current scroll position"
+        },
+        "go-to-mark": {
+            "suggested_key": {
+                "default": "Ctrl+Shift+G",
+                "mac": "Command+Shift+G"
+            },
+            "description": "Go to marked scroll position"
+        }
+    },
+
+    "permissions": [
+        "storage",
+        "tabs",
+        "contextMenus",
+        "scripting"
+    ],
+
+    "host_permissions": [
+        "<all_urls>"
+    ]
 }

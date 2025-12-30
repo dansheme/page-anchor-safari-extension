@@ -4,7 +4,7 @@
         "description": "The display name for the extension."
     },
     "extension_description": {
-        "message": "This is page-anchor. You should tell us what your extension does here.",
+        "message": "Mark and restore scroll positions on web pages. Click Mark to remember your position, then Go to mark to return to it.",
         "description": "Description of what the extension does."
     }
 }
